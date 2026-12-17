@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261217_065933
+TVBox 接口抓取报告  20261218_042728
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -236,7 +236,7 @@ TVBox 接口抓取报告  20261217_065933
   文件: tvbox/夏夏影视.json
   成功URL: https://11405.kstore.space/xiaye/qk4k.json
 
-[凯弟3线] okhttp/3.15
+[凯弟3线] okhttp/4.9.3
   状态: JSON
   文件: tvbox/凯弟3线.json
   成功URL: https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json
