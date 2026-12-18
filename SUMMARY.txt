@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261218_042728
+TVBox 接口抓取报告  20261219_042700
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -156,10 +156,10 @@ TVBox 接口抓取报告  20261218_042728
   文件: None
   成功URL: 
 
-[嗨哥魔改] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[嗨哥魔改] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/嗨哥魔改.json
+  成功URL: https://api.hgyx.vip/hgyx.json
 
 [讴歌] 
   状态: FAILED
@@ -236,7 +236,7 @@ TVBox 接口抓取报告  20261218_042728
   文件: tvbox/夏夏影视.json
   成功URL: https://11405.kstore.space/xiaye/qk4k.json
 
-[凯弟3线] okhttp/4.9.3
+[凯弟3线] okhttp/3.15
   状态: JSON
   文件: tvbox/凯弟3线.json
   成功URL: https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json
